@@ -1,0 +1,8 @@
+sahi
+pandas
+ipython
+openpyxl
+tensorboard
+pyinstaller
+ultralytics
+opencv-python-headless
