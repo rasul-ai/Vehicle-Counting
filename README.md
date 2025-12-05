@@ -1,4 +1,4 @@
-# 🚛 Truck Counting Pro - Professional Desktop Application
+# 🚛 Vehicle Counting - Professional Desktop Application
 
 A professional desktop application for counting trucks in images using YOLO object detection with SAHI (Slicing Aided Hyper Inference). Features include real-time progress tracking, timestamp extraction, detailed logging, and Excel export.
 
